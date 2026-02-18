@@ -1,0 +1,10 @@
+CREATE TABLE tb_presensi (
+    id_presensi INT AUTO_INCREMENT PRIMARY KEY, -- Primary Key
+    id_user VARCHAR(15) NOT NULL,               -- Foreign Key ke tb_member.nim
+    tanggal_kedatangan DATE NOT NULL,
+    waktu_kedatangan TIME NOT NULL,
+    image VARCHAR(255),
+    prodi VARCHAR(100),
+    kelas VARCHAR(10),
+    FOREIGN KEY (id_user) REFERENCES tb_member(nim) ON DELETE CASCADE
+);

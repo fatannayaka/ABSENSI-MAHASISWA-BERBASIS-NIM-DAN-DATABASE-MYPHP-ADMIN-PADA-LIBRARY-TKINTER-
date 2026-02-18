@@ -1,0 +1,6 @@
+CREATE TABLE tb_member (
+    nim VARCHAR(15) PRIMARY KEY, -- Primary Key
+    nama VARCHAR(100) NOT NULL,
+    prodi VARCHAR(100) NOT NULL,
+    kelas VARCHAR(10) NOT NULL
+);
